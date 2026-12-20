@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-20T11:55:43.286Z",
+  "generated_at": "2026-12-20T17:08:42.848Z",
   "login": "shuka0158",
   "public_repos": 14,
   "followers": 11,
   "following": 9,
   "joined_year": 2023,
   "top_stars": 40,
-  "total_stars": 78,
+  "total_stars": 79,
   "stars": {
+    "ytm-tui": 12,
     "Flipper-SubGHz-Tools": 8,
-    "ytm-tui": 11,
     "ARF-Shuka-Edition": 40,
     "Bio": 2,
     "mcp-sentinel": 0,
