@@ -1,13 +1,14 @@
 {
-  "generated_at": "2026-12-31T05:57:32.878Z",
+  "generated_at": "2026-12-31T14:17:53.521Z",
   "login": "shuka0158",
-  "public_repos": 14,
+  "public_repos": 15,
   "followers": 11,
   "following": 9,
   "joined_year": 2023,
   "top_stars": 41,
   "total_stars": 81,
   "stars": {
+    "tardis-sim": 0,
     "ARF-Shuka-Edition": 41,
     "ytm-tui": 13,
     "Flipper-SubGHz-Tools": 8,
